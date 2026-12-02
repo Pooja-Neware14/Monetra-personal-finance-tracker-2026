@@ -1,0 +1,129 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+    padding: 35px;
+}
+
+h1 {
+    color: #123c69;
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+h1 + p {
+    color: #64748b;
+    margin-bottom: 8px;
+}
+
+h1 + p + p {
+    color: #64748b;
+    margin-bottom: 30px;
+}
+
+h2 {
+    color: #123c69;
+    font-size: 19px;
+    margin: 25px 0 12px;
+}
+
+#balance, #income, #expense {
+    display: inline-block;
+    background: white;
+    padding: 22px;
+    margin: 5px 12px 10px 0;
+    width: 220px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+    font-size: 25px;
+}
+
+#balance {
+    color: #087f5b;
+}
+
+#income {
+    color: #16834a;
+}
+
+#expense {
+    color: #dc3545;
+}
+
+#transaction-form {
+    background: white;
+    padding: 25px;
+    max-width: 650px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+}
+
+label {
+    display: inline-block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+input, select {
+    padding: 12px;
+    width: 100%;
+    max-width: 400px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    margin-bottom: 10px;
+}
+
+button {
+    background: #123c69;
+    color: white;
+    padding: 11px 20px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    margin-top: 8px;
+}
+
+button:hover {
+    background: #087f5b;
+}
+
+#transaction-list {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    max-width: 650px;
+    list-style: none;
+}
+
+#transaction-list li {
+    padding: 15px 5px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+#transaction-list li button {
+    margin-left: 12px;
+    background: #dc3545;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 18px;
+    }
+
+    #balance, #income, #expense {
+        width: 100%;
+        margin-right: 0;
+    }
+
+    #transaction-form,
+    #transaction-list {
+        width: 100%;
+    }
+}
